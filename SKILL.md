@@ -1,6 +1,6 @@
 ---
 name: sharia-character-creator
-description: Skill khusus untuk merancang figur karakter visual sesuai kebutuhan naskah dengan mematuhi aturan syariat (kepala terpisah melayang tanpa kesan horor, wajah polos tanpa mata/hidung/telinga/mulut, ekspresi melalui garis rambut alis bertekstur) yang artistik dan menyesuaikan gaya animasi dasar.
+description: Skill khusus untuk merancang figur karakter visual sesuai kebutuhan naskah dengan mematuhi aturan syariat (kepala terpisah melayang tanpa kesan horor, wajah polos sepenuhnya tanpa mata/hidung/telinga/mulut/alis, ekspresi hanya melalui gestur gerak tubuh) yang artistik dan menyesuaikan gaya animasi dasar.
 ---
 
 # Sharia Character Creator (`sharia-character-creator`)
@@ -12,7 +12,7 @@ Skill ini bertindak sebagai **jembatan solusi kreatif** ketika sebuah naskah ani
 ## 1. Tujuan & Resolusi Bentrok Aturan
 
 - **Permasalahan:** Naskah sering kali menuntut adanya tokoh yang berinteraksi atau menunjukkan emosi, sementara aturan dasar larangan *tashwir* menolak penggambaran makhluk bernyawa secara utuh beserta fitur wajahnya.
-- **Solusi:** Merancang figur karakter bergaya *stylized mannequin / artistic floating-head* yang mematuhi kriteria pemutusan nyawa secara visual (kepala terpisah dari badan dan ketiadaan pancaindra), namun dikemas dengan estetika desain karakter yang hangat, ekspresif, dan bertekstur sesuai gaya visual proyek.
+- **Solusi:** Merancang figur karakter bergaya *stylized mannequin / artistic floating-head* yang mematuhi kriteria pemutusan nyawa secara visual (kepala terpisah dari badan dan ketiadaan pancaindra maupun fitur wajah apa pun), namun dikemas dengan estetika desain karakter yang hangat, ekspresif lewat bahasa tubuh, dan bertekstur sesuai gaya visual proyek.
 
 ---
 
@@ -26,18 +26,25 @@ Setiap perancangan karakter wajib menerapkan empat pilar visual berikut:
 - **Pencahayaan:** Gunakan pencahayaan hangat, cerah, atau lembut (*warm ambient lighting*) untuk memperkuat kesan ramah dan bersahabat.
 
 ### B. Wajah Polos Sepenuhnya (*Smooth Blank Face*)
-- **Permukaan Wajah:** Bidang wajah dibuat rata, bersih, dan polos tanpa mata, tanpa hidung, tanpa telinga, dan tanpa mulut.
+- **Permukaan Wajah:** Bidang wajah dibuat rata, bersih, dan polos sepenuhnya tanpa mata, tanpa alis, tanpa hidung, tanpa telinga, dan tanpa mulut. Tidak ada satu pun garis, goresan, atau tanda yang menyerupai fitur wajah.
 - **Penutup Kepala:** Rambut, kerudung, peci, topi, atau sorban tetap dapat digambarkan untuk membentuk siluet identitas dan kepribadian karakter secara jelas.
 
-### C. Ekspresi Melalui Alis Bertekstur (*Expressive Textured Eyebrows*)
-- **Pusat Emosi:** Seluruh emosi karakter (senang, sedih, terkejut, berpikir, bersemangat, ragu) dikomunikasikan melalui perubahan bentuk, kemiringan, dan dinamika **sepasang alis**.
-- **Detail Artistik:** Alis tidak digambar sebagai balok hitam kaku, melainkan berupa **garis-garis helai rambut alis yang jelas, organik, dan bertekstur** selaras dengan kuas atau material gaya animasi yang dipakai.
+### C. Ekspresi Melalui Gestur Gerak (*Expressive Motion Gesture*)
+- **Pusat Emosi:** Seluruh emosi karakter dikomunikasikan hanya melalui bahasa tubuh dan gerakan: kemiringan dan anggukan kepala, posisi bahu, postur badan, gerak tangan dan lengan, langkah kaki, serta ritme dan kecepatan gerak.
+- **Kamus Gestur Emosi:**
+  - Senang / bersemangat: badan tegak sedikit memantul, lengan terbuka atau terangkat, langkah ringan dan cepat.
+  - Sedih: bahu turun, kepala menunduk, gerak lambat, tangan terkulai atau memeluk diri.
+  - Terkejut: badan tersentak mundur, kedua tangan terangkat setinggi dada, kepala sedikit tertarik ke belakang.
+  - Berpikir: kepala miring, satu tangan menyentuh bagian bawah kepala atau bersedekap, berjalan mondar-mandir pelan.
+  - Ragu: menoleh bergantian, tangan saling meremas, langkah maju lalu tertahan.
+  - Marah / tegas: postur kaku, tangan mengepal atau menunjuk, gerak tegas dan patah-patah.
+- **Gambar Statis:** Untuk ilustrasi, thumbnail, atau komik, tampilkan emosi melalui pose yang jelas pada puncak gerakan (*key pose*), siluet badan yang mudah dibaca, serta garis gerak (*motion lines*) atau efek angin pada pakaian bila perlu.
 
 ### D. Adaptasi Tekstur Gaya Animasi Dasar
 Karakter wajib melebur dengan gaya seni (*art style*) utama proyek:
-- **Gaya Ghibli / Lukis Tangan:** Tekstur sapuan kuas *gouache* atau cat air, garis luar (*lineart*) lembut berwarna cokelat tua/hangat, serta arsiran rambut alis yang menyerupai goresan pensil warna atau kuas halus.
-- **Gaya Claymation / Stop-Motion:** Permukaan wajah menyerupai tanah liat matte atau kayu bertekstur halus dengan serat alis yang dipahat/ditempel secara taktil.
-- **Gaya Paper Cutout / Kolase:** Lapisan kertas bertekstur (*grainy paper*) dengan bayangan lembut antar lapisan dan potongan garis alis berserat.
+- **Gaya Ghibli / Lukis Tangan:** Tekstur sapuan kuas *gouache* atau cat air, garis luar (*lineart*) lembut berwarna cokelat tua/hangat, serta lipatan pakaian yang mengikuti arah gerak tubuh.
+- **Gaya Claymation / Stop-Motion:** Permukaan wajah menyerupai tanah liat matte atau kayu bertekstur halus, dengan pose tubuh yang berganti secara taktil per bingkai.
+- **Gaya Paper Cutout / Kolase:** Lapisan kertas bertekstur (*grainy paper*) dengan bayangan lembut antar lapisan dan sendi potongan kertas yang memungkinkan gestur tubuh terbaca jelas.
 - **Gaya 3D Stylized:** Material *matte clay*, porselen hangat, atau kayu halus dengan pencahayaan *global illumination* yang cerah.
 
 ---
@@ -46,12 +53,13 @@ Karakter wajib melebur dengan gaya seni (*art style*) utama proyek:
 
 Saat menerjemahkan desain karakter ke dalam *prompt* generator gambar atau video AI (seperti Google Flow, Midjourney, atau Stable Diffusion):
 
-1. **Deskripsikan Konstruksi Secara Positif:** Gunakan frasa seperti *"stylized artistic character with a smooth completely blank mannequin-like face, floating detached head hovering cleanly above a closed high collar, expressive detailed hair-stroke eyebrows as the only facial feature"*.
-2. **Hindari Kata Negatif (*Negative Words*):** Jangan menuliskan kata *"no eyes, no nose, no mouth, no ears, not horror, no blood"* di dalam *prompt* utama agar AI tidak salah memvisualisasikan kata-kata tersebut.
-3. **Kunci Suasana & Tekstur:** Selalu sertakan deskripsi pencahayaan ramah (*"cheerful storybook atmosphere, soft warm daylight"*) dan tekstur spesifik sesuai gaya animasi dasar.
+1. **Deskripsikan Konstruksi Secara Positif:** Gunakan frasa seperti *"stylized artistic character with a perfectly smooth featureless mannequin-like face, floating detached head hovering cleanly above a closed high collar, emotion conveyed entirely through body language and expressive gestures"*.
+2. **Deskripsikan Gestur Secara Spesifik:** Sebutkan pose dan gerakan yang membawa emosi, misalnya *"head tilted thoughtfully, one hand raised beneath the floating head, slow pacing steps"* atau *"shoulders dropped, head bowed, arms hanging loosely"*.
+3. **Hindari Kata Negatif (*Negative Words*):** Jangan menuliskan kata *"no eyes, no eyebrows, no nose, no mouth, no ears, not horror, no blood"* di dalam *prompt* utama agar AI tidak salah memvisualisasikan kata-kata tersebut.
+4. **Kunci Suasana & Tekstur:** Selalu sertakan deskripsi pencahayaan ramah (*"cheerful storybook atmosphere, soft warm daylight"*) dan tekstur spesifik sesuai gaya animasi dasar.
 
 ### Contoh *Prompt* Karakter (Gaya Ghibli / Storybook)
-> *"Character design sheet of a young traveler in a cozy linen tunic and woven scarf, stylized floating head hovering cleanly above the closed collar with a neat smooth rounded base, completely smooth blank porcelain-like face featuring only expressive textured pencil-drawn hair-stroke eyebrows showing curiosity, hand-painted gouache and watercolor texture, warm Studio Ghibli inspired storybook art style, soft sunlit meadow background, gentle and wholesome atmosphere."*
+> *"Character design sheet of a young traveler in a cozy linen tunic and woven scarf, stylized floating head hovering cleanly above the closed collar with a neat smooth rounded base, perfectly smooth featureless porcelain-like face, curiosity shown through body language: head tilted to one side, leaning forward slightly, one hand raised as if reaching toward something, hand-painted gouache and watercolor texture, warm Studio Ghibli inspired storybook art style, soft sunlit meadow background, gentle and wholesome atmosphere."*
 
 ---
 
@@ -59,6 +67,6 @@ Saat menerjemahkan desain karakter ke dalam *prompt* generator gambar atau video
 
 - [ ] Kepala terpisah secara jelas dan melayang di atas kerah pakaian.
 - [ ] Sambungan bawah kepala dan kerah tertutup bersih, rapi, dan bebas dari kesan horor.
-- [ ] Permukaan wajah polos mulus tanpa mata, hidung, telinga, dan mulut.
-- [ ] Ekspresi emosi terbaca jelas melalui lengkungan dan garis-garis rambut alis yang bertekstur.
+- [ ] Permukaan wajah polos mulus sepenuhnya tanpa mata, alis, hidung, telinga, dan mulut.
+- [ ] Ekspresi emosi terbaca jelas hanya melalui gestur, pose, dan gerak tubuh.
 - [ ] Tekstur permukaan karakter selaras dengan gaya animasi dasar proyek.
